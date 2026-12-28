@@ -25,6 +25,14 @@ def read_directory():
                 or STATES.get(key[:2]) != row["state"]
                 or url.scheme != "https" or not url.hostname or url.username):
             raise ValueError(f"Check county row {key}")
+        source = urlsplit(row["source_url"])
+        guide = urlsplit(row["guide_url"])
+        if (source.scheme != "https" or not source.hostname or source.username
+                or guide.scheme != "https" or guide.netloc != "middleamericahomes.com"
+                or not re.fullmatch(r"/property-records/(indiana|michigan|ohio|pennsylvania)/", guide.path)
+                or not re.fullmatch(r"[a-z-]+", guide.fragment)
+                or not row["question"].strip() or not row["tip"].strip()):
+            raise ValueError(f"Check the search tip and links for county {key}")
         counties[key] = row
     for row in rows("zcta_counties.csv"):
         zcta, key = row["zcta"], row["county_geoid"]
@@ -48,6 +56,8 @@ def main():
                         help="a five-digit Census ZIP Code Tabulation Area")
     parser.add_argument("--check", action="store_true",
                         help="validate the files and show coverage")
+    parser.add_argument("--tips", action="store_true",
+                        help="also show local instructions, sources and county guide links")
     args = parser.parse_args()
     if args.area is None and not args.check:
         parser.error("Enter a ZIP area such as 15003, or use --check.")
@@ -76,6 +86,13 @@ def main():
         office = offices[entry["county_geoid"]]
         print(f"{office['county']}, {office['state']} · {office['resource']}")
         print(office["record_url"])
+        if args.tips:
+            print(office["question"])
+            print(office["tip"])
+            if office["source_url"] != office["record_url"]:
+                print("Source", office["source_url"])
+            print("County map and checklist", office["guide_url"])
+            print()
 
 
 if __name__ == "__main__":

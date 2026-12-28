@@ -4,7 +4,18 @@ The two CSVs are UTF-8 with a header row. Read `county_geoid` and `zcta` as five
 
 ## County offices
 
-[County directory](data/counties.csv) contains 330 distinct county identifiers. Each row gives the two-letter state, county name, kind of resource and HTTPS address of the office or search. The directory uses 239 distinct destinations. For example, all 92 Indiana counties use the same state lookup. Join rows on the county identifier to keep those counties separate.
+[County directory](data/counties.csv) contains 330 distinct county identifiers. Each row gives the two-letter state, county name, kind of resource and HTTPS address of the office or search. The `record_url` column uses 239 distinct destinations. For example, all 92 Indiana counties use the same state lookup. Join rows on the county identifier to keep those counties separate.
+
+Four more columns help you use the office links. The first five columns keep their original order.
+
+| Column | What you can do with it |
+| --- | --- |
+| `question` | Find a problem that comes up in a search for this county. |
+| `tip` | Read the instructions without going online. |
+| `source_url` | Check the local reference for the tip. This can be the same as `record_url`. |
+| `guide_url` | Open the county section on the appropriate state map. |
+
+For example, the [Allen County, Indiana guide](https://middleamericahomes.com/property-records/indiana/#allen) explains how to shorten a Fort Wayne street search and how to enter the parcel number. The [Allen County, Ohio guide](https://middleamericahomes.com/property-records/ohio/#allen) uses a different county office. Match the state and county before you choose a link.
 
 These starting points can help if a local link changes.
 
