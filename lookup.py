@@ -50,6 +50,27 @@ def read_directory():
     return counties, dict(matches)
 
 
+def read_guides(counties):
+    by_county = defaultdict(list)
+    pairs, titles = set(), {}
+    for row in rows("selling_guides.csv"):
+        key, url = row["county_geoid"], row["selling_url"]
+        name = row["guide_name"]
+        if (key not in counties or (key, url) in pairs
+                or any(row[k] != counties[key][k] for k in ("state", "county"))
+                or not re.fullmatch(r"https://middleamericahomes\.com/sell-your-house-fast-"
+                                    r"(indiana|michigan|ohio|pennsylvania)/[a-z0-9-]+/", url)
+                or not name or name != name.strip() or not name.isprintable()
+                or not name[0].isalpha() or titles.get(url, name) != name):
+            raise ValueError(f"Check the selling guide for county {key}")
+        pairs.add((key, url))
+        titles[url] = name
+        by_county[key].append((name, url))
+    if not pairs:
+        raise ValueError("No selling guides found.")
+    return dict(by_county)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("area", metavar="ZCTA", nargs="?",
@@ -58,12 +79,16 @@ def main():
                         help="validate the files and show coverage")
     parser.add_argument("--tips", action="store_true",
                         help="also show local instructions, sources and county guide links")
+    parser.add_argument("--guides", action="store_true",
+                        help="also show available home selling guides for each possible county")
     args = parser.parse_args()
     if args.area is None and not args.check:
         parser.error("Enter a ZIP area such as 15003, or use --check.")
     if args.area is not None and not re.fullmatch(r"[0-9]{5}", args.area):
         parser.error("Enter exactly five digits. Do not enter a street address.")
     offices, matches = read_directory()
+    if args.guides or args.check:
+        guides = read_guides(offices)
     if args.check:
         print(f"{len(offices):,} counties, {len(matches):,} ZIP areas, "
               f"{sum(map(len, matches.values())):,} pairs")
@@ -72,6 +97,13 @@ def main():
         print("Areas that also extend outside the directory:",
               ", ".join(z for z in sorted(matches)
                         if int(matches[z][0]["counties_outside_directory"])) or "none")
+        urls = {url for group in guides.values() for _, url in group}
+        covered = [group for group in matches.values()
+                   if any(row["county_geoid"] in guides for row in group)]
+        print(f"{len(urls):,} selling guides, {len(guides):,} counties, "
+              f"{sum(map(len, guides.values())):,} county and guide pairs")
+        print(f"{len(covered):,} ZIP areas have at least one possible county with a guide. "
+              f"{sum(len(group) > 1 for group in covered):,} of these span multiple counties.")
     if args.area is None:
         return
     group = matches.get(args.area)
@@ -82,6 +114,8 @@ def main():
     print(f"ZIP area {args.area} · check the county on the tax bill before choosing.")
     if int(group[0]["counties_outside_directory"]):
         print("This ZIP area also extends beyond the four states in this directory.")
+    if args.guides:
+        print("Each guide covers places in the county. Check the towns listed in the guide.")
     for entry in group:
         office = offices[entry["county_geoid"]]
         print(f"{office['county']}, {office['state']} · {office['resource']}")
@@ -92,6 +126,15 @@ def main():
             if office["source_url"] != office["record_url"]:
                 print("Source", office["source_url"])
             print("County map and checklist", office["guide_url"])
+        if args.guides:
+            options = guides.get(entry["county_geoid"], [])
+            for name, url in options:
+                print(f"Selling guide · {name}  {url}")
+            if not options:
+                print("No separate local selling guide for this county in this edition.")
+                if not args.tips:
+                    print("County map and checklist", office["guide_url"])
+        if args.tips or args.guides:
             print()
 
 

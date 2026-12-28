@@ -17,23 +17,36 @@ Select your state for a county map and a checklist of parcels to compare with an
 | [Ohio](https://middleamericahomes.com/property-records/ohio/) | 88 | 1,233 | 464 | 43003 | Delaware and Morrow |
 | [Pennsylvania](https://middleamericahomes.com/property-records/pennsylvania/) | 67 | 1,833 | 361 | 15003 | Allegheny and Beaver |
 
+## What should I check before accepting an offer?
+
+Find the county on your bill first. Then choose a guide that covers your town.
+
+| Area | A question the guide answers |
+| --- | --- |
+| [West Central Indiana](https://middleamericahomes.com/sell-your-house-fast-indiana/west-central-indiana/) | I found a septic pumping receipt. What else might a buyer ask for? |
+| [West Michigan lakeshore](https://middleamericahomes.com/sell-your-house-fast-michigan/west-michigan-lakeshore/) | A buyer wants to keep renting my house to summer visitors. Which local office should we call? |
+| [North Central Ohio](https://middleamericahomes.com/sell-your-house-fast-ohio/north-central-ohio/) | My driveway crosses a second lot. How do I check whether the offer includes it? |
+| [Cambria County, Pennsylvania](https://middleamericahomes.com/sell-your-house-fast-pennsylvania/cambria-county/) | Is an old school tax bill already in the closing estimate? |
+
 ## Use the files offline
 
 - [County offices and record links](https://github.com/middleamericahomes/middleamericahomes/blob/main/data/counties.csv) has one row per county. Each row includes a question, a local search tip, a source link and a link to the same county on the map.
 - [ZIP areas and counties](https://github.com/middleamericahomes/middleamericahomes/blob/main/data/zcta_counties.csv) contains 6,830 matches for 4,866 Census areas. Keep all matches when a ZIP area crosses county lines. Area **54540** also extends into Wisconsin, beyond these files.
+- [Local selling guides](https://github.com/middleamericahomes/middleamericahomes/blob/main/data/selling_guides.csv) connects 178 counties to 94 city and regional guides. Some guides cover several counties. A guide may cover only part of a county.
 - [Data notes and sources](https://github.com/middleamericahomes/middleamericahomes/blob/main/DATA.md) explain how to join the files and reproduce the counts.
 
-[Download the directory](https://github.com/middleamericahomes/middleamericahomes/archive/refs/heads/main.zip) and unzip it. From the folder containing `lookup.py`, try these commands with Python 3.9 or newer. The lookup reads the two files on your computer. It makes no network requests.
+[Download the directory](https://github.com/middleamericahomes/middleamericahomes/archive/refs/heads/main.zip) and unzip it. From the folder containing `lookup.py`, try these commands with Python 3.9 or newer. The lookup reads the files on your computer. It makes no network requests.
 
 ```sh
 python3 lookup.py 15003
 python3 lookup.py 15003 --tips
+python3 lookup.py 15003 --guides
 python3 lookup.py --check
 ```
 
-Add `--tips` to read each county’s search instructions offline. Only opening a link requires a connection.
+Add `--tips` to read each county’s search instructions and `--guides` to see local selling guides. You can use both together. For **15003**, the Allegheny County result includes the Pittsburgh guide. Beaver County has a county map and checklist but no separate selling guide in this edition. Only opening a link requires a connection.
 
-You can also open the CSVs in a spreadsheet. Filter the second file by `zcta` and match each `county_geoid` in the first. Compare the results with the tax bill before contacting an office. A postal ZIP by itself cannot establish which county contains a house.
+You can also open the CSVs in a spreadsheet. Filter `zcta_counties.csv` by `zcta` and find each `county_geoid` in the other two files. Compare the results with the tax bill before contacting an office. A postal ZIP by itself cannot establish which county contains a house.
 
 ## Comparing offers
 

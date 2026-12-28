@@ -1,6 +1,6 @@
 # How to use the county files
 
-The two CSVs are UTF-8 with a header row. Read `county_geoid` and `zcta` as five-character strings. The county identifier combines a two-digit state code with a three-digit county code. It disambiguates names such as Allen County in Indiana and Allen County in Ohio.
+The three CSVs are UTF-8 with a header row. Read `county_geoid` and `zcta` as five-character strings. The county identifier combines a two-digit state code with a three-digit county code. It disambiguates names such as Allen County in Indiana and Allen County in Ohio.
 
 ## County offices
 
@@ -44,6 +44,22 @@ To reproduce the selection, read the national file as pipe-separated text. Keep 
 Count distinct ZIP areas rather than summing the repeated counts. There are 1,526 areas shared by several counties in these four states. One additional area, 54540, includes land in Gogebic County, Michigan and Vilas County, Wisconsin. Only the Michigan office is listed here.
 
 A large land overlap says nothing about where a particular house sits. Keep even small overlaps. The files contain no parcel boundaries, street addresses, owner names, property values or transaction history.
+
+## City and regional selling guides
+
+[Local selling guides](data/selling_guides.csv) lists the choices offered by the [property records finder](https://middleamericahomes.com/property-records/) on December 28, 2026. The table pairs each county with every applicable guide. A row contains `county_geoid`, `state`, `county`, `guide_name` and `selling_url`. Use `selling_url` to open the selling guide. The `guide_url` field in the county directory opens a map and checklist.
+
+| County location | Counties with a guide | County and guide pairs |
+| --- | ---: | ---: |
+| Indiana | 71 | 87 |
+| Michigan | 36 | 52 |
+| Ohio | 49 | 62 |
+| Pennsylvania | 22 | 26 |
+| Total | 178 | 227 |
+
+The table has 94 distinct guide URLs. A region can cross state lines. The Michiana guide includes places in Berrien and Cass counties in Michigan. The Greater Cincinnati guide includes places in Dearborn and Franklin counties in Indiana. Use the state shown in the county row even when the link points to a neighboring state.
+
+Match on `county_geoid` and keep all county rows, including those without a guide. In 3,275 ZIP areas, at least one possible county has a guide. Of those areas, 1,166 span multiple counties in the directory. To count ZIP areas, count each `zcta` just once after matching. Check the listed towns before using a guide for a specific property.
 
 ## Check the join
 
