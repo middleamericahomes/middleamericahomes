@@ -32,6 +32,7 @@ county_geoid,state,county,guide_name,selling_url
 18057,IN,Hamilton County,Noblesville,https://middleamericahomes.com/sell-your-house-fast-indiana/noblesville-in/
 18059,IN,Hancock County,Indianapolis suburbs,https://middleamericahomes.com/sell-your-house-fast-indiana/indianapolis-suburbs/
 18061,IN,Harrison County,Southern Indiana,https://middleamericahomes.com/sell-your-house-fast-indiana/southern-indiana/
+18063,IN,Hendricks County,Hendricks County,https://middleamericahomes.com/sell-your-house-fast-indiana/hendricks-county/
 18063,IN,Hendricks County,Indianapolis suburbs,https://middleamericahomes.com/sell-your-house-fast-indiana/indianapolis-suburbs/
 18065,IN,Henry County,East Central Indiana,https://middleamericahomes.com/sell-your-house-fast-indiana/east-central-indiana/
 18067,IN,Howard County,Kokomo,https://middleamericahomes.com/sell-your-house-fast-indiana/kokomo-in/
@@ -42,6 +43,7 @@ county_geoid,state,county,guide_name,selling_url
 18081,IN,Johnson County,Greenwood,https://middleamericahomes.com/sell-your-house-fast-indiana/greenwood-in/
 18081,IN,Johnson County,Indianapolis suburbs,https://middleamericahomes.com/sell-your-house-fast-indiana/indianapolis-suburbs/
 18083,IN,Knox County,Southern Indiana,https://middleamericahomes.com/sell-your-house-fast-indiana/southern-indiana/
+18085,IN,Kosciusko County,Kosciusko County,https://middleamericahomes.com/sell-your-house-fast-indiana/kosciusko-county/
 18085,IN,Kosciusko County,Northeast Indiana,https://middleamericahomes.com/sell-your-house-fast-indiana/northeast-indiana/
 18087,IN,LaGrange County,Northeast Indiana,https://middleamericahomes.com/sell-your-house-fast-indiana/northeast-indiana/
 18089,IN,Lake County,Gary,https://middleamericahomes.com/sell-your-house-fast-indiana/gary-in/
@@ -86,6 +88,7 @@ county_geoid,state,county,guide_name,selling_url
 18179,IN,Wells County,Northeast Indiana,https://middleamericahomes.com/sell-your-house-fast-indiana/northeast-indiana/
 18181,IN,White County,North Central Indiana,https://middleamericahomes.com/sell-your-house-fast-indiana/north-central-indiana/
 18183,IN,Whitley County,Northeast Indiana,https://middleamericahomes.com/sell-your-house-fast-indiana/northeast-indiana/
+26005,MI,Allegan County,South Haven,https://middleamericahomes.com/sell-your-house-fast-michigan/south-haven/
 26005,MI,Allegan County,Southwest Michigan,https://middleamericahomes.com/sell-your-house-fast-michigan/southwest-michigan/
 26005,MI,Allegan County,West Michigan lakeshore,https://middleamericahomes.com/sell-your-house-fast-michigan/west-michigan-lakeshore/
 26013,MI,Baraga County,Michigan’s Upper Peninsula,https://middleamericahomes.com/sell-your-house-fast-michigan/upper-peninsula/
@@ -130,6 +133,7 @@ county_geoid,state,county,guide_name,selling_url
 26147,MI,St. Clair County,Southeast Michigan,https://middleamericahomes.com/sell-your-house-fast-michigan/southeast-michigan/
 26149,MI,St. Joseph County,Southwest Michigan,https://middleamericahomes.com/sell-your-house-fast-michigan/southwest-michigan/
 26155,MI,Shiawassee County,Mid-Michigan,https://middleamericahomes.com/sell-your-house-fast-michigan/mid-michigan/
+26159,MI,Van Buren County,South Haven,https://middleamericahomes.com/sell-your-house-fast-michigan/south-haven/
 26159,MI,Van Buren County,Southwest Michigan,https://middleamericahomes.com/sell-your-house-fast-michigan/southwest-michigan/
 26161,MI,Washtenaw County,Ann Arbor,https://middleamericahomes.com/sell-your-house-fast-michigan/ann-arbor-mi/
 26163,MI,Wayne County,Dearborn,https://middleamericahomes.com/sell-your-house-fast-michigan/dearborn-mi/
@@ -146,6 +150,7 @@ county_geoid,state,county,guide_name,selling_url
 39023,OH,Clark County,Dayton to Lima area,https://middleamericahomes.com/sell-your-house-fast-ohio/dayton-to-lima/
 39023,OH,Clark County,Springfield,https://middleamericahomes.com/sell-your-house-fast-ohio/springfield-oh/
 39025,OH,Clermont County,Greater Cincinnati,https://middleamericahomes.com/sell-your-house-fast-ohio/greater-cincinnati/
+39027,OH,Clinton County,Blanchester and Wilmington,https://middleamericahomes.com/sell-your-house-fast-ohio/blanchester-wilmington/
 39029,OH,Columbiana County,Mahoning Valley,https://middleamericahomes.com/sell-your-house-fast-ohio/mahoning-valley/
 39031,OH,Coshocton County,Appalachian Ohio,https://middleamericahomes.com/sell-your-house-fast-ohio/appalachian-ohio/
 39033,OH,Crawford County,North Central Ohio,https://middleamericahomes.com/sell-your-house-fast-ohio/north-central-ohio/
@@ -160,6 +165,7 @@ county_geoid,state,county,guide_name,selling_url
 39049,OH,Franklin County,Columbus suburbs,https://middleamericahomes.com/sell-your-house-fast-ohio/columbus-suburbs/
 39051,OH,Fulton County,Northwest Ohio,https://middleamericahomes.com/sell-your-house-fast-ohio/northwest-ohio/
 39057,OH,Greene County,Beavercreek,https://middleamericahomes.com/sell-your-house-fast-ohio/beavercreek-oh/
+39057,OH,Greene County,Centerville,https://middleamericahomes.com/sell-your-house-fast-ohio/centerville/
 39061,OH,Hamilton County,Cincinnati,https://middleamericahomes.com/sell-your-house-fast-ohio/cincinnati-oh/
 39061,OH,Hamilton County,Greater Cincinnati,https://middleamericahomes.com/sell-your-house-fast-ohio/greater-cincinnati/
 39063,OH,Hancock County,Northwest Ohio,https://middleamericahomes.com/sell-your-house-fast-ohio/northwest-ohio/
@@ -177,6 +183,7 @@ county_geoid,state,county,guide_name,selling_url
 39099,OH,Mahoning County,Youngstown,https://middleamericahomes.com/sell-your-house-fast-ohio/youngstown-oh/
 39101,OH,Marion County,North Central Ohio,https://middleamericahomes.com/sell-your-house-fast-ohio/north-central-ohio/
 39109,OH,Miami County,Dayton to Lima area,https://middleamericahomes.com/sell-your-house-fast-ohio/dayton-to-lima/
+39113,OH,Montgomery County,Centerville,https://middleamericahomes.com/sell-your-house-fast-ohio/centerville/
 39113,OH,Montgomery County,Dayton,https://middleamericahomes.com/sell-your-house-fast-ohio/dayton-oh/
 39113,OH,Montgomery County,Dayton to Lima area,https://middleamericahomes.com/sell-your-house-fast-ohio/dayton-to-lima/
 39113,OH,Montgomery County,Kettering,https://middleamericahomes.com/sell-your-house-fast-ohio/kettering-oh/
@@ -194,8 +201,10 @@ county_geoid,state,county,guide_name,selling_url
 39153,OH,Summit County,Akron,https://middleamericahomes.com/sell-your-house-fast-ohio/akron-oh/
 39153,OH,Summit County,Northeast Ohio,https://middleamericahomes.com/sell-your-house-fast-ohio/northeast-ohio/
 39155,OH,Trumbull County,Mahoning Valley,https://middleamericahomes.com/sell-your-house-fast-ohio/mahoning-valley/
+39155,OH,Trumbull County,Trumbull County,https://middleamericahomes.com/sell-your-house-fast-ohio/trumbull-county/
 39157,OH,Tuscarawas County,Appalachian Ohio,https://middleamericahomes.com/sell-your-house-fast-ohio/appalachian-ohio/
 39161,OH,Van Wert County,Northwest Ohio,https://middleamericahomes.com/sell-your-house-fast-ohio/northwest-ohio/
+39165,OH,Warren County,Blanchester and Wilmington,https://middleamericahomes.com/sell-your-house-fast-ohio/blanchester-wilmington/
 39167,OH,Washington County,Marietta and Belpre,https://middleamericahomes.com/sell-your-house-fast-ohio/marietta-belpre/
 39171,OH,Williams County,Northwest Ohio,https://middleamericahomes.com/sell-your-house-fast-ohio/northwest-ohio/
 39173,OH,Wood County,Northwest Ohio,https://middleamericahomes.com/sell-your-house-fast-ohio/northwest-ohio/
