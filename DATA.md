@@ -95,3 +95,32 @@ with (data / "zcta_counties.csv").open(encoding="utf-8", newline="") as f:
 ```
 
 Expect one Ohio auditor entry for Delaware County and one for Morrow County. The local `lookup.py --check` command also checks for unknown counties, duplicate pairs, malformed links and inconsistent counts. It does not contact the offices or test website availability.
+
+## State maps and counts
+
+| State map | Counties | Census ZIP areas | Areas that cross counties within the state | Example | Both counties to check |
+| --- | ---: | ---: | ---: | --- | --- |
+| [Indiana](https://middleamericahomes.com/property-records/indiana/) | 92 | 807 | 359 | 46001 | Delaware and Madison |
+| [Michigan](https://middleamericahomes.com/property-records/michigan/) | 83 | 993 | 342 | 48014 | Lapeer and St. Clair |
+| [Ohio](https://middleamericahomes.com/property-records/ohio/) | 88 | 1,233 | 464 | 43003 | Delaware and Morrow |
+| [Pennsylvania](https://middleamericahomes.com/property-records/pennsylvania/) | 67 | 1,833 | 361 | 15003 | Allegheny and Beaver |
+
+### Example in Ohio
+
+The Census area for **45107** includes land in Brown, Clermont, Clinton and Warren counties in Ohio. A nearby search for **45177** points to Clinton County alone. Both numbers describe 2020 Census geography. The bill or deed tells you which office to check for your parcel.
+
+## Use the lookup offline
+
+[Download the directory](https://github.com/middleamericahomes/middleamericahomes/archive/refs/heads/main.zip) and unzip it. From the folder containing `lookup.py`, try these commands with Python 3.9 or newer. The lookup reads the files on your computer. It makes no network requests.
+
+```sh
+python3 lookup.py 15003
+python3 lookup.py 15003 --tips
+python3 lookup.py 15003 --guides
+python3 lookup.py --check
+python3 county_summary.py --check
+```
+
+Add `--tips` to read each county’s search instructions and `--guides` to see local selling guides. You can use both together. For **15003**, the Allegheny County result includes the Pittsburgh guide. Beaver County has a county map and checklist but no separate selling guide in this edition. Only opening a link requires a connection.
+
+You can also open the CSVs in a spreadsheet. Filter `zcta_counties.csv` by `zcta` and find each `county_geoid` in the other files. Compare the results with the tax bill before contacting an office. A postal ZIP by itself cannot establish which county contains a house.
