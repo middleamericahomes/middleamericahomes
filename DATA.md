@@ -58,7 +58,7 @@ A large land overlap says nothing about where a particular house sits. Keep even
 
 For example, 13 Census ZIP areas have land in Clinton County, Ohio. Nine extend into another county. Six of those nine reach at least three counties. The 45107 area touches Brown, Clermont, Clinton and Warren counties. In contrast, the 45177 area falls entirely in Clinton County in this table. Use the county on the parcel record to confirm a specific home.
 
-Each shared area counts once for every county it touches. Summing the rows would double-count those areas. The county table includes cross-state overlaps, even outside our four states. The state-level table in the README counts only overlaps between counties in that state. These figures describe geography and tell us nothing about how many residents live in the overlap.
+Each shared area counts once for every county it touches. Summing the rows would double-count those areas. The county table includes cross-state overlaps, even outside our four states. The [state table below](#state-maps-and-counts) counts only overlaps between counties in that state. These figures describe geography and tell us nothing about how many residents live in the overlap.
 
 To verify the published numbers locally, extract the repository and run `python3 county_summary.py --check`. Run `python3 county_summary.py` to print a fresh copy of the table. Both commands use the included local files.
 

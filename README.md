@@ -28,6 +28,14 @@ Say you’d get $4,000 more on the day you sell if you wait and fix the house. B
 
 [Compare two written offers](https://middleamericahomes.com/compare-house-offers/). Count each bill once. If you still have a loan, ask how much you’d owe on each sale date.
 
+## Can I come back for my things?
+
+If you hand over the keys on Friday and the truck comes Saturday, who opens the door?
+
+Ask the buyer before you sign. Pick a time, name the rooms you need and agree on who pays for pickup. Put it in writing. If the truck is late, what’s the backup plan?
+
+[Use the free moving checklist](https://middleamericahomes.com/moving-checklist-for-home-sellers/) or [print a one-page pickup plan](https://middleamericahomes.com/worksheets/before-you-hand-over-the-keys.pdf).
+
 ## Questions people ask before they sell
 
 | Area | Practical guide |
