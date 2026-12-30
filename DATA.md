@@ -124,3 +124,7 @@ python3 county_summary.py --check
 Add `--tips` to read each county’s search instructions and `--guides` to see local selling guides. You can use both together. For **15003**, the Allegheny County result includes the Pittsburgh guide. Beaver County has a county map and checklist but no separate selling guide in this edition. Only opening a link requires a connection.
 
 You can also open the CSVs in a spreadsheet. Filter `zcta_counties.csv` by `zcta` and find each `county_geoid` in the other files. Compare the results with the tax bill before contacting an office. A postal ZIP by itself cannot establish which county contains a house.
+
+## Other data for sellers
+
+[When do I have to hand over the keys?](closing-and-moving/README.md) compares what 118 linked pages said about choosing a closing day and staying afterward. The December 30, 2026 review includes a table for 23 city lists, the source links and an offline way to check the counts.
