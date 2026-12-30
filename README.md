@@ -61,6 +61,7 @@ If your garage or an empty lot has a separate tax bill, ask the company handling
 
 ## Use the files offline
 
+- [Offer and closing times](https://github.com/middleamericahomes/middleamericahomes/tree/main/offer-times) compares 108 buyer pages. Ask, “Do the 24 hours start when I call or when you visit?”
 - [As-is offers and visits](https://github.com/middleamericahomes/middleamericahomes/tree/main/as-is-offers) compares what 23 city lists say about a buyer coming inside. Ask, “When is my price final?”
 - [Closing and moving dates](https://github.com/middleamericahomes/middleamericahomes/tree/main/closing-and-moving) shows which pages mention staying after the sale. Ask, “When do you need the keys?”
 - [County offices and record links](https://github.com/middleamericahomes/middleamericahomes/blob/main/data/counties.csv) has one row per county. Each row includes a question, a local search tip, a source link and a link to the same county on the map.
