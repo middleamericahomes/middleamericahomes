@@ -61,6 +61,8 @@ If your garage or an empty lot has a separate tax bill, ask the company handling
 
 ## Use the files offline
 
+- [As-is offers and visits](https://github.com/middleamericahomes/middleamericahomes/tree/main/as-is-offers) compares what 23 city lists say about a buyer coming inside. Ask, “When is my price final?”
+- [Closing and moving dates](https://github.com/middleamericahomes/middleamericahomes/tree/main/closing-and-moving) shows which pages mention staying after the sale. Ask, “When do you need the keys?”
 - [County offices and record links](https://github.com/middleamericahomes/middleamericahomes/blob/main/data/counties.csv) has one row per county. Each row includes a question, a local search tip, a source link and a link to the same county on the map.
 - [ZIP areas and counties](https://github.com/middleamericahomes/middleamericahomes/blob/main/data/zcta_counties.csv) contains 6,830 matches for 4,866 Census areas. Keep all matches when a ZIP area crosses county lines. Area **54540** also extends into Wisconsin, beyond these files.
 - [Local selling guides](https://github.com/middleamericahomes/middleamericahomes/blob/main/data/selling_guides.csv) connects 180 counties to 100 city and regional guides. Some guides cover several counties. A guide may cover only part of a county.
@@ -68,4 +70,4 @@ If your garage or an empty lot has a separate tax bill, ask the company handling
 
 [Download the directory](https://github.com/middleamericahomes/middleamericahomes/archive/refs/heads/main.zip) to use the files in a spreadsheet or run the [offline lookup](https://github.com/middleamericahomes/middleamericahomes/blob/main/DATA.md#use-the-lookup-offline).
 
-*Updated December 29, 2026. County and ZIP data come from the 2020 U.S. Census. Some offices charge for copies. The files contain no homeowner or sale records.*
+*Updated December 30, 2026. County and ZIP data come from the 2020 U.S. Census. Some offices charge for copies. The files contain no homeowner or sale records.*
